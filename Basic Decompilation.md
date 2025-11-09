@@ -3,7 +3,11 @@ This is a really basic guide for using **decomp.me** to create matching function
 
 ## Get function assembly
 
-Select any function you please that is inserted through a macro named `INCLUDE_ASM`, go to the repo folder and follow the path indicated by the function. There you will find an assembly version of the yet not decompiled function, grab it and follow the next section.
+Look for function of your interest that is inserted through a macro named `INCLUDE_ASM`.
+
+`INCLUDE_ASM("asm/bodyprog/nonmatchings/bodyprog_80070B84", func_80071620)`
+
+Go to the repo folder and follow the path indicated by the function, there you will find a file with the function name with the \*.s extension, copy the content of the file and follow to the next section.
 
 > [!WARNING]
 > Some functions can be already decompiled, but inserted with a define that label them as non-matching.
@@ -59,7 +63,7 @@ If the function uses jump tables, decomp.me/m2c will ask for jtbl data before it
   ; original function code here (`glabel func_XXXX` through `.size func_XXXX`)
   ```
 
-The file the `INCLUDE_ASM` points to always include this, however, the complete assembly counterpart of the C files (used for comparison) doesn't come with them.
+The file the `INCLUDE_ASM` points to always include this, however, the assembly counterpart of the C files (used for Objdiff comparison) doesn't come with them.
 
 ### .rodata / code offset mismatch
 

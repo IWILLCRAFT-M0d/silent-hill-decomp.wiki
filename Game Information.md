@@ -1,4 +1,4 @@
-# Game Information
+
 A collection of all sorts of relevant information regarding the setup, dependencies, environment, etc. of the game.
 
 ## SDK
@@ -19,9 +19,10 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/wiki/File_Formats) document.
 
 ## Game Builds
+
 ### Known Releases
 
-Several pre-release demos and versions were released during development. A table of known releases is listed below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool supports extracting from each version listed here.
+Some pre-release demos were released during development of the game and the game received many retail releases with differences as well some prototypes and press demos has been released throughout the time. A table of known releases is listed below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool supports extracting from each version listed here.
 
 > [!NOTE]  
 > This repo only targets the **Silent Hill (U) v1.1** release, though other releases give insights into parts of the code or include code/data which may be useful for the decompilation.

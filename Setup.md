@@ -119,7 +119,7 @@ In case of working regenerating the game's assembly or looking for add multiple 
 ## Setup - Windows (Ninja)
 
 ### Install build dependencies
-
+The build process has the following requirements:
 * [Install Python](https://www.python.org/downloads/windows/)
 * [Install Git](https://git-scm.com/install/windows)
 
