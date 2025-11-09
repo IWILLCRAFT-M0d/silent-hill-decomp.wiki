@@ -18,7 +18,8 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/wiki/File_Formats) document.
 
-## Known Releases
+## Game Builds
+### Known Releases
 
 Several pre-release demos and versions were released during development. A table of known releases is listed below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool supports extracting from each version listed here.
 
