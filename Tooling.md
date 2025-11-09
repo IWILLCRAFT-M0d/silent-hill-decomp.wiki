@@ -13,6 +13,31 @@ Emoose please add details
 
 ### [Map Tool](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/maptool.py)
 
+Tool to assist with the recognition of function shared among overlays. `maptool.py` main mode compares the assembly of functions from map1 folder against map2, and prints matching filenames.
+
+Funcs are compared by removing any block-comments and data/func refs, and then checking Levenshtein distance. Any with distance = 0 will then be printed.
+
+If a matching func is found which is named as sharedFunc_XXXXXXXX_0_s00 in map1 folder (where 0_s00 is map number, eg. map0_s00) It will also print out lines to add in map2 sym.txt file and #includes to add in \*.c file, to allow the func to be shared.
+
+The tool also allows parsing/listing map file headers, and searching map files for specific character IDs
+
+For it usage write: `python3 maptool.py [options] [map1] [map2]`
+
+Map comparison options (map1/map2 required):
+* `--matchings`              Only compare map1 'matchings' against map2 'nonmatchings'
+* `--nonmatchings`           Only compare map1 'nonmatchings' against map2 'nonmatchings'
+** If none of above are set, will compare both against map2 'nonmatchings'
+* `--replace`                Replace INCLUDE_ASM for 'sharedFunc' funcs in map2 .c with #include
+* `--updsyms`                Update and reorder map2 sym.txt with shared functions
+* `--when [funcName]`        Only apply --replace / --updsyms if funcName has been matched in this map (to help with sub-function false-positives)
+
+Map header options:
+* `--list [MAP_NAME]`        List character spawns from MAP_NAME map headers
+* `--searchChara [CHAR_ID]`  Search and list any maps that contain CHAR_ID
+
+(more info at https://github.com/Vatuu/silent-hill-decomp/issues/74#issuecomment-2816256817)
+
+
 Emoose please add details
 
 ### [bin2c.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/bin2c.py)
