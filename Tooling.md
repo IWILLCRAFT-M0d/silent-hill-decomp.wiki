@@ -4,7 +4,9 @@ List of tools used for the decompilation process and guides to their usage.
 
 ### [flags_fp_conv.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/flags_fp_conv.py)
 
-Converts any Q format integer (0x7CCC, -0x1444, 0xFFFE0DDD, 4096) into float equivalents and convert small code lines to a project specific macros or inline functions that produces the same code (for example: `g_SavegamePtr->eventFlags_168[X]` expressions to `Savegame_EventFlagGet(Z)` / `Savegame_EventFlagSet` / `Savegame_EventFlagClear`)
+**TODO (Unfinished Description)**
+
+Converts any Q format integer (`0x7CCC`, `-0x1444`, `0xFFFE0DDD`, 4096) into float equivalents and convert small code lines to a project specific macros or inline functions that produces the same code (for example: `g_SavegamePtr->eventFlags_168[X]` expressions to `Savegame_EventFlagGet(Z)` / `Savegame_EventFlagSet` / `Savegame_EventFlagClear`)
 
 Q12 is used by default, but can be specified by including it in the line (`4096 Q8` or `Q8(0x1337)` to convert to Q8)
 May need to round the result afterward
@@ -12,6 +14,8 @@ May need to round the result afterward
 Emoose please add details
 
 ### [Map Tool](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/maptool.py)
+
+**TODO (Unfinished Description)**
 
 Tool to assist with the recognition of function shared among overlays. `maptool.py` main mode compares the assembly of functions from map1 folder against map2, and prints matching filenames.
 
@@ -37,14 +41,12 @@ Map header options:
 
 (more info at https://github.com/Vatuu/silent-hill-decomp/issues/74#issuecomment-2816256817)
 
-
-Emoose please add details
-
 ### [bin2c.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/bin2c.py)
 
-Emoose please add details
+**TODO**
 
 ### [configs_formatter.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/configs_formatter.py)
+
 A Python script is provided to rearrange registered symbol in `*.sym.txt` files based on addresses. Prior to committing, run it with `python3 tools/configs_formatter.py`.
 
 ## Analysis Tools

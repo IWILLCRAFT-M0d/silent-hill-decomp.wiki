@@ -3,7 +3,7 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 ## SDK
 
-- Psy-Q Version: 4.4.0, with some 4.3.0 / 4.3.1 libraries, based on SDK `printver` output: [versions.txt](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/tree/master/lib/versions.txt)
+- Psy-Q Version: 4.4.0, with some 4.3.0 / 4.3.1 libraries, based on SDK `printver` output: [versions.txt](https://github.com/Vatuu/silent-hill-decomp/tree/master/lib/versions.txt)
 - The **Official Playstation Magazine Demo 16 (U)/OPM16** uses an previous version of the SDK.
 
 ## Libraries
@@ -16,7 +16,7 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 ## File Formats
 
-Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/wiki/File_Formats) document.
+Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/Vatuu/silent-hill-decomp/wiki/File_Formats) document.
 
 ## Game Builds
 

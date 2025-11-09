@@ -140,7 +140,7 @@ After dumping, the `.BIN` file must be placed as `rom/image/SLUS-00707.bin` in t
 ### Setup Python virtual environment and requirements
 You can set up an environment in the repository folder with the following:
 ```
-python -m venv venv                      # Creates `.venv` folder with environment.
+python -m venv venv                       # Creates `.venv` folder with environment.
 venv\Scripts\activate.bat                 # Activates environment (must be run in every new terminal session).
 python -m pip install -r requirements.txt # Installs project requirements from `requirements.txt`.
 ```
