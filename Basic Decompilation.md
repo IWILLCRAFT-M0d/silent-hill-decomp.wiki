@@ -9,9 +9,6 @@ Look for function of your interest that is inserted through a macro named `INCLU
 
 Go to the repo folder and follow the path indicated by the function, there you will find a file with the function name with the \*.s extension, copy the content of the file and follow to the next section.
 
-> [!WARNING]
-> Some functions can be already decompiled, but inserted with a define that label them as non-matching.
-
 ## **[decomp.me](https://decomp.me/)** / **[m2c](https://github.com/matt-kempster/m2c)**
 
 decomp.me allows decompiling functions using m2c, while providing a live diff view that compares the compiled C code against the original assembly, letting you edit C code directly in the browser and see the changes in real time.
