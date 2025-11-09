@@ -3,7 +3,7 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 ## SDK
 
-- Psy-Q Version: 4.4.0, with some 4.3.0 / 4.3.1 libraries, based on SDK `printver` output: [versions.txt](/lib/versions.txt)
+- Psy-Q Version: 4.4.0, with some 4.3.0 / 4.3.1 libraries, based on SDK `printver` output: [versions.txt](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/tree/master/lib/versions.txt)
 - The **Official Playstation Magazine Demo 16 (U)/OPM16** uses an previous version of the SDK.
 
 ## Libraries
@@ -16,11 +16,11 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 ## File Formats
 
-Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](/docs/File%20Formats.md) document.
+Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/wiki/File_Formats) document.
 
 ## Known Releases
 
-Several pre-release demos and versions were released during development. A table of known releases is listed below. The [silentassets](/tools/silentassets/extract.py) tool supports extracting from each version listed here.
+Several pre-release demos and versions were released during development. A table of known releases is listed below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool supports extracting from each version listed here.
 
 > [!NOTE]  
 > This repo only targets the **Silent Hill (U) v1.1** release, though other releases give insights into parts of the code or include code/data which may be useful for the decompilation.

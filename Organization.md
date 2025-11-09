@@ -1,5 +1,3 @@
-# Organization
-
 ## Main Files
 Silent Hill is comprised out of 3 main files. The executable, and two file containers: ``SILENT.`` and ``HILL.``.
 

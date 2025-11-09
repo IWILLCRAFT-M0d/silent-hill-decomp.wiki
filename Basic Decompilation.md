@@ -1,4 +1,3 @@
-# Decompilation Process
 
 This is a really basic guide for using **decomp.me** to create matching function decompilations. In case of working in map functions we recommend looking to [map tool](https://github.com/IWILLCRAFT-M0d/silent-hill-decomp/wiki/Tooling#Map_Tool) guides as maps contain shared function among each other.
 

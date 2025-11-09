@@ -2,8 +2,6 @@
 
 Code style conventions implemented for the project, as we seek for a consistent looking code we created this conventions to follow.
 
-Additionally, due the lack of debug symbols we had to invent naming conventions as are also looking for making a well covered and documented code.
-
 ## Format
 Code uses the Allman indentation style, placing braces on separate lines with indentations of 4 spaces.
 
@@ -143,9 +141,9 @@ if (g_Player_IsAlive)
 if (g_Player_IsAlive == true)
 ```
 
-## Organization Tools
+# Organization Tools
 
-### Clang-format
+## Clang-format
 The repository includes a `clang-format` configuration to help enforce code consistency. Git also has a command to handle formatting modified files.
 
 Follow these steps prior to committing:
@@ -158,10 +156,13 @@ Follow these steps prior to committing:
 3. Review the changes with `git diff`, then re-stage and commit them:</br>
    `git add src/`
 
-### configs_formatter.py
+## [configs_formatter.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/configs_formatter.py)
 A Python script is provided to rearrange registered symbol in `*.sym.txt` files based on addresses. Prior to committing, run it with `python3 tools/configs_formatter.py`.
 
 # Naming Conventions
+
+Due the lack of debug symbols we had to invent naming conventions as are also looking for making a well covered and documented code.
+
 If the original name of a function, enum, or struct and most of its variables, entries, or fields are known, those names should be used.
 
 If the original names are unknown, follow a systematic naming pattern.

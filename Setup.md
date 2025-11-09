@@ -1,4 +1,3 @@
-# Setup
 The project building can be handled in two ways: through Makefile (recommended) or Ninja. Both can be compiled in Linux and Windows, however, Makefile requires some Unix handler in order to work in Windows, in this project we use WSL2. Ninja can be built natively in both Windows and Linux.
 
 At the moment of writing this setup guide, the project only supports the NTSC-U 1.1 release. The project intends to add support to other retail releases with, however, we still have uncertainty about the coverage of other publicly available builds.
@@ -117,7 +116,7 @@ In case of working regenerating the game's assembly or looking for add multiple 
 > [!NOTE]
 > `-ver/--game_version` don't use this argument as the required configuration files for other versions are still not available.
 
-## Windows (Ninja)
+## Setup - Windows (Ninja)
 
 ### Install build dependencies
 

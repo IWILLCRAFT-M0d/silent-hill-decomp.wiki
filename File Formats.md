@@ -1,4 +1,3 @@
-## File Formats
 The game uses a number of custom file formats to store data related to models, levels, cutscenes, and other game assets.
 
 Some of these formats have been documented over the years, but a few still remain mostly unknown (or were only ever documented on long-closed-down websites).
@@ -17,7 +16,7 @@ The table below summarizes each file format encountered so far, their known or s
 | .BIN | Overlay code, loaded into memory when needed by the game. | - |
 | .CMP | Unknown, found in 'TEST' folder, compressed? | - |
 | .DAT | Data for demo playback, contains button states for each frame. | - |
-| .DMS | Cutscene keyframe data. | [sh1_dms.bt](/docs/file_formats/sh1_dms.bt) |
+| .DMS | Cutscene keyframe data. | [sh1_dms.bt](https://github.com/Vatuu/silent-hill-decomp/tree/master/docs/file_formats/sh1_dms.bt) |
 | .ILM | Skeletal models. | [sh1_model.bt](https://github.com/Sparagas/Silent-Hill/blob/main/010%20Editor%20-%20Binary%20Templates/sh1_model.bt) by Sparagas |
 | .IPD | Local static models. | [sh1_model.bt](https://github.com/Sparagas/Silent-Hill/blob/main/010%20Editor%20-%20Binary%20Templates/sh1_model.bt) by Sparagas, [sh_ipd2obj](https://github.com/belek666/sh_ipd2obj) by belek666 |
 | .KDT | Konami MIDI tracker files. | [kdt-tool](https://github.com/Nisto/kdt-tool) by Nisto |
@@ -31,12 +30,12 @@ The table below summarizes each file format encountered so far, their known or s
 ### `SILENT.` & `HILL.` Containers
 The game keeps all of its data merged together inside the `SILENT.` and `HILL.` files on the game disc. `SILENT.` contains data/overlay files, while `HILL.` contains XA audio & video.
 
-These containers have no header or file table inside it, instead the list of files is kept in the main executable, in a [slightly-transformed way](/src/main/filetable.c.inc).
+These containers have no header or file table inside it, instead the list of files is kept in the main executable, in a [slightly-transformed way](https://github.com/Vatuu/silent-hill-decomp/src/main/filetable.c.inc).
 
 The game itself usually refers to each file by its index in the table, and uses the table to find which sector to seek to in order to read the file.
 
 > [!NOTE]  
-> [silentassets.py](/tools/silentassets/extract.py) tool can handle parsing the file table and extracting from these containers.
+> [silentassets.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool can handle parsing the file table and extracting from these containers.
 
 ### Folder Paths
 Folder names were fortunately left included in the file table, even though game itself doesn't appear to make use of them:
