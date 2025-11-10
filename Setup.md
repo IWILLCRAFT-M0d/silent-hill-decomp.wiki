@@ -1,6 +1,6 @@
-The project building can be handled in two ways: through Makefile (recommended) or Ninja. Both can be compiled in Linux and Windows, however, Makefile requires some Unix handler in order to work in Windows, in this project we use WSL2. Ninja can be built natively in both Windows and Linux.
+The project building can be handled in two ways: through Makefile (recommended) or Ninja. Both can be compiled in Linux and Windows, however, Makefile requires some Unix handler in order to work on Windows, for this project we use WSL2, and Ninja can be built natively in both Windows and Linux.
 
-At the moment of writing this setup guide, the project only supports the NTSC-U 1.1 release. The project intends to add support to other retail releases with, however, we still have uncertainty about the coverage of other publicly available builds.
+At the moment of writing this setup guide, the project only supports the NTSC-U 1.1 release. The project intends to add support to other retail releases, however.
 
 ## Setup - Linux/Windows (WSL2) (Makefile & Ninja)
 
@@ -49,11 +49,11 @@ Once the build has finished, a folder named `build` will be generated and a chec
 
 Make rules available:
 * `build`: Builds the executable and overlays. After compilation, it compares checksums with the original files.
-** `reset-build`: Forcely rebuilds all the C code of the executable and overlays. After compilation, it compares checksums with the original files.
-** `clean-build`: Renegerates the project configuration and builds the executable and overlays. After compilation, it compares checksums with the original files.
+* * `reset-build`: Forcely rebuilds all the C code of the executable and overlays. After compilation, it compares checksums with the original files.
+* * `clean-build`: Renegerates the project configuration and builds the executable and overlays. After compilation, it compares checksums with the original files.
 * `progress`: Builds the code of the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow.
-** `reset-progress`: Forcely rebuilds all the C code of the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow.
-** `clean-progress`: Renegerates and builds the project configuration and builds the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow. This command doesn't affect previously generated Objdiff target files.
+* * `reset-progress`: Forcely rebuilds all the C code of the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow.
+* * `clean-progress`: Renegerates and builds the project configuration and builds the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow. This command doesn't affect previously generated Objdiff target files.
 * `objdiff-config`: Generates project configuration for [Objdiff.](https://github.com/encounter/objdiff)
 * `compilation-test`: Runs both progress and matching build processes and checks if any of them fails.
 
@@ -83,7 +83,7 @@ By default the Makefile will consider the variables `BUILD_*` variables in Addit
 > `clean-build/clean-progress/compilation-test` is obligatory if the decompilation configuration files inside the `configs` folder or the `Makefile` have been modified when intending to work on different overlays.
 
 > [!NOTE]
-> `GAME_VERSION` don't touch this variable as the required configuration files for other versions are still not available.
+> `GAME_VERSION` Doesn't have any other option available as required configuration files for other versions are still not available.
 
 ### Build the code - Ninja
 Run `python3 ninja_config.py -iso_e` to extract needed assets and code from the binary.
@@ -114,7 +114,7 @@ By default the configuration file will build the executable and all overlays, bu
 In case of working regenerating the game's assembly or looking for add multiple overlays to the workflow add an `r` at the ending of the input value (For example: `-set M00` will always generate a new `build.ninja` file, then in case of then using `-set M01` will generate a new file without `MAP0_S00`, but in case of using `-set M00` and then `-set M01R` the `ninja.build` will now include both overlays.
 
 > [!NOTE]
-> `-ver/--game_version` don't use this argument as the required configuration files for other versions are still not available.
+> `-ver/--game_version` will not work as this argument requires configuration files for other versions which are still not available.
 
 ## Setup - Windows (Ninja)
 
@@ -174,4 +174,4 @@ By default the configuration file will build the executable and all overlays, bu
 In case of working regenerating the game's assembly or looking for add multiple overlays to the workflow add an `r` at the ending of the input value (For example: `-set M00` will always generate a new `build.ninja` file, then in case of then using `-set M01` will generate a new file without `MAP0_S00`, but in case of using `-set M00` and then `-set M01R` the `ninja.build` will now include both overlays.
 
 > [!NOTE]
-> `-ver/--game_version` don't use this argument as the required configuration files for other versions are still not available.
+> `-ver/--game_version` will not work as this argument requires configuration files for other versions which are still not available.
